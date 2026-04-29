@@ -1,0 +1,14 @@
+# Local agent / IDE state — not part of the open-source skill suite
+.claude/
+.omc/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python tooling (skills-ref local installs, etc.)
+.venv/
+__pycache__/
+*.pyc
